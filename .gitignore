@@ -1,0 +1,16 @@
+# 忽略所有数据文件夹
+data/
+datasets/
+temp/
+
+# 忽略常见的数据文件格式
+*.csv
+*.json
+*.xlsx
+*.zip
+*.pt
+*.h5
+*.npy
+
+# 忽略日志文件
+*.log
